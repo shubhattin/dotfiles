@@ -387,6 +387,7 @@ hl.bind("CTRL + ALT + T", hl.dsp.exec_cmd("t3code"))
 hl.bind("CTRL + ALT + B", hl.dsp.exec_cmd("helium-browser"))
 hl.bind("CTRL + ALT + I", hl.dsp.exec_cmd("brave"))
 hl.bind("CTRL + ALT + O", hl.dsp.exec_cmd("helium-browser --incognito"))
+hl.bind("CTRL + ALT + U", hl.dsp.exec_cmd("brave --incognito"))
 
 -- Noctalia panels / session
 hl.bind("SUPER + V", hl.dsp.exec_cmd(noctalia .. " panel-toggle clipboard"))
