@@ -5,6 +5,7 @@
     "sessionUrl": false
   },
   "model": "opus",
+  "autoCompactWindow": 800000,
   "enabledPlugins": {
     "posthog@posthog": true
   },
