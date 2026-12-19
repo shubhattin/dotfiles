@@ -5,22 +5,12 @@
     "sessionUrl": false
   },
   "model": "opus",
-  "autoCompactWindow": 800000,
-  "enabledPlugins": {
-    "posthog@posthog": true
-  },
-  "extraKnownMarketplaces": {
-    "posthog": {
-      "source": {
-        "source": "github",
-        "repo": "PostHog/ai-plugin"
-      }
-    }
-  },
+  "enabledPlugins": {},
   "modelSettings": {
     "claude-fable-5-2": {
       "effortLevel": "high"
     }
   },
+  "autoCompactWindow": 800000,
   "theme": "dark"
 }

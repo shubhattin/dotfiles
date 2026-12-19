@@ -400,6 +400,9 @@ hl.bind(mainMod .. " + L", hl.dsp.exec_cmd(noctalia .. " session lock"))
 hl.bind("CTRL + ALT + DELETE", hl.dsp.exec_cmd(noctalia .. " panel-toggle session"))
 hl.bind(mainMod .. " + SHIFT + F7", hl.dsp.exec_cmd(noctalia .. " session lock-and-suspend"), { locked = true })
 
+-- Caffeine (idle inhibitor) toggle, syncs with the cup icon in the bar
+hl.bind("CTRL + ALT + M", hl.dsp.exec_cmd(noctalia .. " caffeine-toggle"), { locked = true })
+
 -- Screenshots
 hl.bind(mainMod .. " + SHIFT + Print", hl.dsp.exec_cmd("hyprshot -m region"), { dont_inhibit = true }) -- works over the VM too
 hl.bind(mainMod .. " + Print", hl.dsp.exec_cmd("hyprshot -m output"), { dont_inhibit = true })
